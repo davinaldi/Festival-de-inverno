@@ -1,0 +1,44 @@
+body{
+    background-color: white;
+
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+    gap: 20px;
+    border-radius: 100px;
+}
+.f{
+    background-color:blue;
+    width: 75px;
+}
+nav{
+    background-color: cornflowerblue;
+    border-radius: 35px;
+}
+section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    
+}
+.t1{
+    color: black;
+    font-family: initial;
+    background-color: white;
+    border-radius: 10px;
+}
+
+        footer{
+            background-color: blue;
+            border-radius: 20px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-top: 50px;
+            align-items: center;
+        }
